@@ -1,0 +1,12 @@
+# Normalize line endings (Termux, Windows and plugin)
+* text=auto eol=lf
+
+# Binaries: no text diff/merge
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.pdf binary
+*.zip binary
+*.mp4 binary
