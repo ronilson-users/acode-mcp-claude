@@ -5,3 +5,5 @@ dist/
 plugin.zip
 setup-commitizen.sh
 github-sync.sh
+.claude
+.agentes
