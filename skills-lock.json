@@ -1,0 +1,75 @@
+{
+  "skills": {
+    "grill-me": {
+      "commit": "76ba169cc56bb35965631da669b185495559db56",
+      "computedHash": "ab1acb9fbd9eaee03da254abb8a8de228d1e7a07475fe959da4a5eefa34ea4b9",
+      "skillPath": "skills/produtividade/grill-me/SKILL.md",
+      "source": "ronilson-users/CODE_SKILLS",
+      "sourceType": "github"
+    },
+    "grilling": {
+      "commit": "76ba169cc56bb35965631da669b185495559db56",
+      "computedHash": "d5a97de4772ce8bd340be2870235fe94a0c97ec19cfb33f1d9459d59a9dbbd40",
+      "skillPath": "skills/produtividade/grilling/SKILL.md",
+      "source": "ronilson-users/CODE_SKILLS",
+      "sourceType": "github"
+    },
+    "handoff": {
+      "commit": "76ba169cc56bb35965631da669b185495559db56",
+      "computedHash": "1b0bcb3a4fc86b2fd3ced50146d519ae7a244097b56c9ae5c806e81654fddafb",
+      "skillPath": "skills/produtividade/handoff/SKILL.md",
+      "source": "ronilson-users/CODE_SKILLS",
+      "sourceType": "github"
+    },
+    "implementar": {
+      "commit": "76ba169cc56bb35965631da669b185495559db56",
+      "computedHash": "f50e419ac918b9102f74a232ecea2dfc50a69ee6676501cadd38b4ea3b598768",
+      "skillPath": "skills/implementar/SKILL.md",
+      "source": "ronilson-users/CODE_SKILLS",
+      "sourceType": "github"
+    },
+    "planejar": {
+      "commit": "76ba169cc56bb35965631da669b185495559db56",
+      "computedHash": "7c071b5f948b4bc3565cd93c0884768f8a6cfaadd5a0602683914a64a8ce5da4",
+      "skillPath": "skills/planejar/SKILL.md",
+      "source": "ronilson-users/CODE_SKILLS",
+      "sourceType": "github"
+    },
+    "revisar": {
+      "commit": "76ba169cc56bb35965631da669b185495559db56",
+      "computedHash": "ef997600dee78a573d6e8081a6bad84c26372249bae1a712f7195e4fc6f5005f",
+      "skillPath": "skills/revisar/SKILL.md",
+      "source": "ronilson-users/CODE_SKILLS",
+      "sourceType": "github"
+    },
+    "teach": {
+      "commit": "76ba169cc56bb35965631da669b185495559db56",
+      "computedHash": "6bc7be78af568fde6118b80731e3499ce6a7ee031ecb8c135218dbb26406dee0",
+      "skillPath": "skills/produtividade/teach/SKILL.md",
+      "source": "ronilson-users/CODE_SKILLS",
+      "sourceType": "github"
+    },
+    "to-questionnaire": {
+      "commit": "76ba169cc56bb35965631da669b185495559db56",
+      "computedHash": "0bcb2b31a45a3d176daa07c16d6532ee7819b802de081090c3fa856702767b13",
+      "skillPath": "skills/produtividade/to-questionnaire/SKILL.md",
+      "source": "ronilson-users/CODE_SKILLS",
+      "sourceType": "github"
+    },
+    "wait-what": {
+      "commit": "76ba169cc56bb35965631da669b185495559db56",
+      "computedHash": "70c9bf9f5a84b6849760f9492f569d5aa12307a0310323fde5f583144730c26c",
+      "skillPath": "skills/produtividade/wait-what/SKILL.md",
+      "source": "ronilson-users/CODE_SKILLS",
+      "sourceType": "github"
+    },
+    "writing-for-agents": {
+      "commit": "76ba169cc56bb35965631da669b185495559db56",
+      "computedHash": "e79a2476b2417b228922453478d9505a6b9af19f3a412e560728ce62ed3555ca",
+      "skillPath": "skills/produtividade/writing-for-agents/SKILL.md",
+      "source": "ronilson-users/CODE_SKILLS",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
